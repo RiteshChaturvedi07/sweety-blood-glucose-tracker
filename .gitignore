@@ -1,0 +1,42 @@
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+server/dist/
+client/dist/
+*.tsbuildinfo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.test.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.bak
+*.tmp
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Testing artifacts
+coverage/
+.playwright-cli/
+playwright-report/
+test-results/
+
+# Google AI Studio artifacts
+.aistudio/
+metadata.json
+
+# IDE settings
+.vscode/
+.idea/
+
+# Unused package manager lockfile
+bun.lock
